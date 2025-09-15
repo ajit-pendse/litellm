@@ -46,6 +46,7 @@ If `db.useStackgresOperator` is used (not yet implemented):
 | `pdb.maxUnavailable`           | Maximum number/percentage of pods that can be unavailable during **voluntary** disruptions (choose **one** of minAvailable/maxUnavailable) | `null`  |
 | `pdb.annotations`              | Extra metadata annotations to add to the PDB                                                                                   | `{}`    |
 | `pdb.labels`                   | Extra metadata labels to add to the PDB                                                                                        | `{}`    |
+| `deploymentLabels`             | Extra metadata labels to add to the deployment                                                                                 | `{}`    |
 
 #### Example `proxy_config` ConfigMap from values (default):
 
