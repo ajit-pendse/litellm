@@ -249,3 +249,13 @@ pdb:
   maxUnavailable: null   # e.g. 1 or "20%"
   annotations: {}
   labels: {}
+
+
+extraResources:
+  []
+  # - apiVersion: v1
+  #   kind: ConfigMap
+  #   metadata:
+  #     name: example-configmap
+  #   data:
+  #     example-key: example-value
